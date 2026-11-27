@@ -1,3 +1,32 @@
+> This is a uni assignment, skip if you're looking around my profile.
+
+# Λύση — Κωνσταντίνος Πατσατζάκης (ΑΕΜ 11037)
+
+Η αναφορά είναι στο [`report/report.pdf`](report/report.pdf) και οι διαφάνειες στο [`report/slides.pdf`](report/slides.pdf).
+
+| | |
+|---|---|
+| `src/kernels.c` | τα σειριακά κομμάτια: bisection μιας γραμμής, γραμμή του sparse × dense, Morton codes, χωρισμός κελιού, κέντρα μάζας, Barnes–Hut για ένα σημείο |
+| `src/seq.c`, `src/pthreads.c`, `src/openmp.c`, `src/cilk.c` | οι τέσσερις εκδόσεις: μόνο το πώς μοιράζεται η δουλειά |
+| `src/main.c` | ανάγνωση, χρονομέτρηση κάθε φάσης, έλεγχος με το reference, αποθήκευση |
+| `scripts/bench.sh` | όλες οι μετρήσεις → `results/*.csv` |
+| `scripts/predict.py` | πρόβλεψη για το `coPapersDBLP` από το `com-Amazon` |
+| `scripts/plots.py` | γραφήματα (`report/figures/`) και πίνακες |
+| `results/<graph>-out.mat` | τα β, F<sup>attr</sup>, F<sup>rep</sup>, Z (και η κλίση) για κάθε γράφο |
+
+```bash
+make                                   # bin/tsne_{seq,pthreads,openmp,cilk}
+./bin/tsne_openmp data/coPapersDBLP -p 16          # -m leaf, -t theta, -r reps, -o out.mat
+CILK_NWORKERS=16 ./bin/tsne_cilk data/coPapersDBLP
+./bin/tsne_openmp data/k49_norm_10NN -D            # και η άμεση O(n^2) απωστική
+bash scripts/bench.sh && python3 scripts/plots.py  # όλες οι μετρήσεις και τα γραφήματα
+```
+
+Κάθε εκτέλεση τυπώνει τον χρόνο κάθε φάσης (διάμεσος 5 επαναλήψεων), το σφάλμα ως προς το
+reference και ένα hash των αποτελεσμάτων· οι τέσσερις εκδόσεις δίνουν το ίδιο hash για κάθε p.
+
+---
+
 # Parallel & Distributed Computer Systems 2026
 # Homework 1
 # Seeing a Graph: t-SNE with Barnes–Hut

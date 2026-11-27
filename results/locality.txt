@@ -1,0 +1,3 @@
+k49_norm_10NN avg deg 16.0 median |i-j| 11245 frac |i-j|<64: 0.00 top 1% rows hold 4% of nnz
+com-Amazon avg deg 5.5 median |i-j| 96362 frac |i-j|<64: 0.01 top 1% rows hold 8% of nnz
+coPapersDBLP avg deg 56.4 median |i-j| 70 frac |i-j|<64: 0.49 top 1% rows hold 7% of nnz

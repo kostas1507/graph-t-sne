@@ -1,0 +1,3 @@
+kind,version,graph,n,nnz,p,m,theta,tP,tattr,ttree,tcom,twalk,tgrad,tdirect,errbeta,errFattr,errFrep,errZ,nodes,levels,hash
+RUN,openmp,k49_norm_10NN,38547,618158,1,16,0.5,6.980536e-02,1.049287e-03,2.562884e-03,7.668400e-05,5.457228e-02,3.287100e-05,1.696296e+00,1.221e-04,1.288e-05,9.119e-03,5.024e-03,7483,10,24837ff1e1bc4bca
+RUN,openmp,k49_norm_10NN,38547,618158,16,16,0.5,1.171328e-02,2.990164e-03,9.509020e-04,2.083900e-05,6.348389e-03,2.256200e-05,2.535382e-01,1.221e-04,1.288e-05,9.119e-03,5.024e-03,7483,10,24837ff1e1bc4bca

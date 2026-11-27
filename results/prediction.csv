@@ -1,0 +1,16 @@
+phase,driver,version,p,amazon,predicted
+tP,nnz,seq,1,4.919890e-02,8.101261e-01
+tattr,nnz,seq,1,7.045475e-03,1.160132e-01
+ttree,n log n,seq,1,2.590561e-02,4.338653e-02
+tcom,n,seq,1,6.837620e-04,1.103627e-03
+twalk,n log n,seq,1,6.501253e-01,1.088825e+00
+tP,nnz,openmp,1,5.026170e-02,8.276266e-01
+tattr,nnz,openmp,1,7.002786e-03,1.153103e-01
+ttree,n log n,openmp,1,2.599626e-02,4.353835e-02
+tcom,n,openmp,1,6.710080e-04,1.083041e-03
+twalk,n log n,openmp,1,6.495735e-01,1.087901e+00
+tP,nnz,openmp,16,6.229566e-03,1.025782e-01
+tattr,nnz,openmp,16,1.741354e-03,2.867374e-02
+ttree,n log n,openmp,16,7.596949e-03,1.272331e-02
+tcom,n,openmp,16,1.713110e-04,2.765047e-04
+twalk,n log n,openmp,16,7.535708e-02,1.262075e-01
